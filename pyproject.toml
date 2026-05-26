@@ -8,7 +8,7 @@ dependencies = [
   "mediapipe>=0.10.35",
   "opencv-contrib-python>=4.13.0",
   "dbus-next>=0.2.3",
-  "numpy>=2.4.4",
+  "numpy>=2.4.6",
 ]
 
 [project.optional-dependencies]
